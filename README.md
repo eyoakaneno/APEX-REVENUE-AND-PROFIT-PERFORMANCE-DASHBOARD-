@@ -5,7 +5,7 @@
 This project focuses on analysing Sales and financial performance data to evaluate revenue generation,cost structure and profitability across different product categories,geographical regions and sales channels.
 The dashboard was developed using Microsoft Excel to transform raw sales data into meaningful business insights that support data driven decision making.
 
- 3. Business Problem
+ 2. Business Problem
     
 Businesses need to understand which products,regions and sales channels contribute most to revenue and profitability.
 The objective was to identify profitable business segments,examine cost patterns,evaluate financial performance and highlight areas requiring management attention.
@@ -22,10 +22,13 @@ This project uses Excel-based analysis and dashboard visualisation to improve vi
 
  4. Tools and Technologies
 - Microsoft Excel
+- Power Query(Data Cleaning and Transformation)
 - Pivot Tables
 - Pivot Charts
-- Excel Formulas
-- Interactive Dashboard visualisation
+- Excel Formulas and Functions
+- Interactive Dashboard Development
+- Financial and Profitability Analysis
+- Data Visualization
 
  5. Data Preparation
  The dataset was prepared for analysis using Excel and Power Query.
@@ -54,12 +57,11 @@ The analysis focused on:
    
 -Analysis of 18,240 sales transactions revealed the following:
 
--Europe recorded the highest regional profit.
--Profitability varied across sales channels,highlighting the importance of channel performance monitoring.
--Household was the highest product category,generating $832,221.58 profit.
--Oceania recorded the lowest regional profit.
--Personal care was the second highest profit generating category.
--Q4 recorded the highest quarterly revenue of $3.71million.
+-Regional performance: Europe recorded the highest regional profit of approximately $1.14million.
+-Product category: Household generated the highest category profit of approximately $832,221.58.
+-Category Performance:Beverages recorded the lowest profit among the five product categories,at approximately $524,200.
+-Quarterly Performance: Q4 recorded the highest quarterly revenue of $3.71million.
+- Sales Channel Performance: Profitability varied across the four sales channels,highlighting opportunities to improve channel performance.
 
   9.  Business Recommendations
     
