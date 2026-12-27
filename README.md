@@ -63,7 +63,7 @@ The analysis focused on:
 -Quarterly Performance: Q4 recorded the highest quarterly revenue of $3.71million.
 - Sales Channel Performance: Profitability varied across the four sales channels,highlighting opportunities to improve channel performance.
 
-  9.  Business Recommendations
+9.  Business Recommendations
     
 - Investigate the cost structure and pricing strategy of the Beverages category to improve profitability.
 - Maintain the performance of the Household category through effective inventory and sales management.
