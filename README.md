@@ -77,7 +77,11 @@ Aspiring Data Analyst | Excel | Power Query | Financial Analytics
  
  11. Dashboard Preview
 
-The following screenshot shows the Revenue and Profit Performance Dashboard developed using Microsoft Excel.
+"The following screenshot shows the Revenue and Profit Performance Dashboard developed using Microsoft Excel".
+
+
+
+
 
 
 
