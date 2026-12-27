@@ -36,6 +36,7 @@ This project uses Excel-based analysis and dashboard visualisation to improve vi
 - Profit Margin 
 
 7. Key Findings and Business Insights
+
 Analysis of 18,240 sales transactions revealed the following:
 The business generated total Net revenue of $14.45 million and net profit of $3.31 million.
 The overall net profit margin was 22.90%, indicating that the business retained approximately $22.90 in net profit for every $100 of net revenue.
@@ -52,6 +53,7 @@ Q4 recorded the highest quarterly revenue of $3.71million.
 - Review the pricing,purchasing costs and sales volume of low profit products,particularly sparkling water Berry.
 - Monitor operating expenses and marketing expenditure to protect the overall profit margin.
 - Use quarterly revenue trends to improve demand forecasting,inventory planning and sales targets.
+  
 9.Conclusion
   This project demonstrates how Microsoft Excel can transform raw sales data into actionable business intelligence.
   Through data analysis,PivotTables,PivotCharts and interactive dashboard visualisation,the project provides insights into revenue,profitability,product performance and regional performance.
