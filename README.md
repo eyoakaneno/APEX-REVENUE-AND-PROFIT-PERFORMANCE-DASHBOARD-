@@ -82,6 +82,10 @@ Aspiring Data Analyst | Excel | Power Query | Financial Analytics
 ![Apex Revenue and Profit Performance Dashboard](./APEX-DASHBOARD.png)
 
 
+ 12. Project Files
+APEX ASSG.AKANENO EYO.xlsx
+
+
 
 
 
