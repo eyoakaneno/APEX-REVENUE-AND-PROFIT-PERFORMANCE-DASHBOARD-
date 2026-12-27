@@ -38,6 +38,7 @@ This project uses Excel-based analysis and dashboard visualisation to improve vi
 7. Key Findings and Business Insights
 
 -Analysis of 18,240 sales transactions revealed the following:
+
 -The business generated total Net revenue of $14.45 million and net profit of $3.31 million.
 -The overall net profit margin was 22.90%, indicating that the business retained approximately $22.90 in net profit for every $100 of net revenue.
 -Household was the highest-profit product category,generating $832,221.58.
