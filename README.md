@@ -46,7 +46,7 @@ Laundry Detergent was the highest profit individual product,generating $239,943.
 Beverages recorded the lowest category profit margin at approximately 14.02%,highlighting a potential profitability concern.
 Q4 recorded the highest quarterly revenue of $3.71million.
 
- 9. Business Recommendations
+ 8. Business Recommendations
 - Investigate the cost structure and pricing strategy of the Beverages category to improve its profitability.
 - Maintain the performance of the Household category through effective inventory and sales management.
 - Analyse the factors contributing to Europe's strong performance and identify opportunities to replicate successful strategies and in other regions.
