@@ -35,16 +35,27 @@ This project uses Excel-based analysis and dashboard visualisation to improve vi
 - Total Profit
 - Profit Margin 
 
-7. Key Findings
-The dashboard provides a visual summary of revenue and profit performance. Specific findings will be documented based on the results obtained from the analysis.
+7. Key Findings and Business Insights
+Analysis of 18,240 sales transactions revealed the following:
+The business generated total Net revenue of $14.45 million and net profit of $3.31 million.
+The overall net profit margin was 22.90%, indicating that the business retained approximately $22.90 in net profit for every $100 of net revenue.
+Household was the highest-profit product category,generating $832,221.58.
+Europe was the highest performing region,contributing $1,135,420 in profit.
+Laundry Detergent was the highest profit individual product,generating $239,943.56.
+Beverages recorded the lowest category profit margin at approximately 14.02%,highlighting a potential profitability concern.
+Q4 recorded the highest quarterly revenue of $3.71million.
 
- 8. Business Recommendations
-- Monitor revenue and profitability regularly.
-- Identify products or business segments contributing most to profit.
-- Investigate areas with weak profitability.
-- Use performance trends to guide business planning.
-9. Project File
-The Excel workbook containing the analysis and dashboard is available in this repository.
+ 9. Business Recommendations
+- Investigate the cost structure and pricing strategy of the Beverages category to improve its profitability.
+- Maintain the performance of the Household category through effective inventory and sales management.
+- Analyse the factors contributing to Europe's strong performance and identify opportunities to replicate successful strategies and in other regions.
+- Review the pricing,purchasing costs and sales volume of low profit products,particularly sparkling water Berry.
+- Monitor operating expenses and marketing expenditure to protect the overall profit margin.
+- Use quarterly revenue trends to improve demand forecasting,inventory planning and sales targets.
+9.Conclusion
+  This project demonstrates how Microsoft Excel can transform raw sales data into actionable business intelligence.
+  Through data analysis,PivotTables,PivotCharts and interactive dashboard visualisation,the project provides insights into revenue,profitability,product performance and regional performance.
+  The findings demonstrate the importance of data driven decision making in business performance management.
 10. Author
 Akaneno Eyo
 
