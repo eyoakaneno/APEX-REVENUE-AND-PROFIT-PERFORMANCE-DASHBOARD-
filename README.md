@@ -73,3 +73,9 @@ This project uses Excel-based analysis and dashboard visualisation to improve vi
 Akaneno Eyo
 
 Aspiring Data Analyst | Excel | Power Query | Financial Analytics
+
+ 11. Dashboard Preview
+The following screenshot shows the interactive Revenue and Profit Performance Dashboard developed using Microsoft Excel.
+![Apex Revenue and Profit Dashboard]
+(APEX-DASHBOARD.png)
+
