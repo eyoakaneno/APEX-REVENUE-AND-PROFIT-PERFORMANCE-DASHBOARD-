@@ -79,7 +79,7 @@ Aspiring Data Analyst | Excel | Power Query | Financial Analytics
 
 "The following screenshot shows the Revenue and Profit Performance Dashboard developed using Microsoft Excel".
 
-
+![Apex Revenue and Profit Performance Dashboard](./APEX-DASHBOARD.png)
 
 
 
