@@ -53,7 +53,7 @@ This project uses Excel-based analysis and dashboard visualisation to improve vi
 
 -Q4 recorded the highest quarterly revenue of $3.71million.
 
-  8. Business Recommendations
+  8.  Business Recommendations
     
 - Investigate the cost structure and pricing strategy of the Beverages category to improve its profitability.
 - Maintain the performance of the Household category through effective inventory and sales management.
@@ -62,13 +62,13 @@ This project uses Excel-based analysis and dashboard visualisation to improve vi
 - Monitor operating expenses and marketing expenditure to protect the overall profit margin.
 - Use quarterly revenue trends to improve demand forecasting,inventory planning and sales targets.
   
- 9.Conclusion
+ 9. Conclusion
 
   This project demonstrates how Microsoft Excel can transform raw sales data into actionable business intelligence.
   Through data analysis,PivotTables,PivotCharts and interactive dashboard visualisation,the project provides insights into revenue,profitability,product performance and regional performance.
   The findings demonstrate the importance of data driven decision making in business performance management.
   
- 10. Author
+ 10.  Author
     
 Akaneno Eyo
 
